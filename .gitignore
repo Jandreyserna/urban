@@ -1,0 +1,13 @@
+#dependencias
+node_modules/
+/npm-debug.log*
+
+#variables de entorno
+.env
+
+#dockerignore
+.dockerignore
+
+#archivos del sistema operativo
+.DS_Store
+Thumbs.db
