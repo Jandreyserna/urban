@@ -1,13 +1,14 @@
-#dependencias
+# Dependencias
 node_modules/
-/npm-debug.log*
+npm-debug.log*
 
-#variables de entorno
+# Variables de entorno (usa backend/.env.example como plantilla)
 .env
 
-#dockerignore
-.dockerignore
+# Build / caché del frontend
+frontend/dist/
+frontend/.angular/
 
-#archivos del sistema operativo
+# Sistema operativo
 .DS_Store
 Thumbs.db

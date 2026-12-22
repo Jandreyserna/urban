@@ -1,0 +1,11 @@
+{
+  "name": "@urbano/shared",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kernel compartido de los microservicios: errores, auth, logger, validación y utilidades",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.3"
+  }
+}
